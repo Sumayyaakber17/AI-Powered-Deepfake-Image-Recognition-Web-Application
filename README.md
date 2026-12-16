@@ -1,0 +1,2 @@
+# AI-Powered-Deepfake-Image-Recognition-Web-Application
+The project was developed using Python, PyTorch, OpenCV, Streamlit, and Hugging Face Transformers. The system processes uploaded images using image preprocessing, face detection, metadata analysis, and a Vision Transformer (ViT) AI model to classify images as real or fake. A Streamlit web interface was created for uploading images and viewing 
